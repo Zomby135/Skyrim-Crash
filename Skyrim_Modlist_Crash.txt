@@ -1,0 +1,105 @@
+*DLC: HearthFires
+*DLC: Dragonborn
+*DLC: Dawnguard
+*Creation Club: ccQDRSSE001-SurvivalMode
+*Creation Club: ccBGSSSE037-Curios
+*Creation Club: ccBGSSSE025-AdvDSGS
+*Creation Club: ccBGSSSE001-Fish
+*Creation Club: _ResourcePack
+ +Obscure's College of Winterhold
+ +Honed Metal
+ +ArteFakes - Unique Artifacts Replacer
+ +Beef Unending - A Civil War Replacer
+ +Vanilla Hair remake
+ +SSE FPS Stabilizer
+ +RaceMenu
+ +SkyUI
+ +PapyrusUtil SE - Modders Scripting Utility
+Functions
+ +JContainers SE
+ +Recursion Monitor
+ +Animation Queue fix
+ +OnMagicEffectApply Replacer
+ +Papyrus Tweaks NG
+ +Vanilla Scripting Enhancements
+ +powerofthree's Papyrus Extender
+ +powerofthree's Tweaks
+ +Vanilla Script (micro)Optimizations
+ +Shadow Boost
+ +SSE Display Tweaks
+ +Unofficial Skyrim Special Edition Patch -
+USSEP
+ +Lightened Skyrim
+ +Skyrim Priority SE AE - CPU Performance
+FPS Optimizer
+ +crash Logger SSE AE VR - PDB support
+ +ConsoleUtilSSE NG
+ +Address Library for SKSE Plugins
+ +SMP-NPC crash fix
+ +Skyrim Landscape and Water Fixes
+ +Tragedian's Fabulous Followers AIO
+ +Spell Perk Item Distributor
+ +Strange Runes
+ +Alternative Runes - Strange Runes texture
+mod
+ +SkyrimVR Strange Runes - Spellcasting
+Enhanced VR Edition
+ +Elemental Mastery Magic
+ +Immersive Illusion Spells
+ +Perk Entry Point Extender
+ +Comprehensive Attack Rate Patch - SKSE
+ +Custom Skills Framework
+ +Venomancy
+ +monster race crash fix
+ +Lost Grimoire SSE
+ +Blended Roads
+ +Simplest Roads - Footstep Consistency
+Patch
+ +Simplest Roads
+ +Northern Roads - Clutters Only My Version
+ +Better Jumping SE
+ +Project New Reign - Nemesis Unlimited
+Behavior Engine
+ +Nemesis Output
+ +XP32 Maximum Skeleton Special Extended
+ +Faster HDT-SMP
+ +Faithful Faces - NPC Overhaul with SMP
+Hair Physics
+ +Dynamic Activation Key
+ +Simple Hunting Overhaul
+ +Headhunter - Bounties Redone
+ +Missives
+ +Book 'Em
+ +Dynamic Location Popups
+ +SkyHUD
+ +Dear Diary Dark Mode (warm text)
+ +MCM Helper
+ +TrueHUD - HUD Additions
++Untarnished UI 1.1.6
+ +Tween Menu Overhaul - Untarnished UI
+Reskin
+ +Swiftly Order Squad - Follower Commands
+UI
+ +Swiftly Order Squad - Tween Menu
+Overhaul
+ +Tween Menu Overhaul - Untarnished UI
+Reskin
+ +Scaleform Translation Plus Plus NG
+ +Quest Journal Overhaul
+ +Improved Loading Screen Colors
++Lore-Friendly Load Screen Compendium (16-
+9) (2K)
+ +Infinity UI
++Local Map Upgrade
++Dragon's Eye Minimap
+ +Favorites Menu Effects Description
+ +HitMarker
+ +Smart Talk (Dialogue Menu Enhancer)
+ +Predictable Persuasion
+ +FormList Manipulator - FLM
+ +Follower Stats
++Legendary Map
++Legendary Map - Untarnished UI Reskin
+ +Auto Audio Switch
++Widescreen Scale Removed for 1-6-1130
+and higher
